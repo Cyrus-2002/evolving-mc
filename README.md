@@ -12,6 +12,7 @@
 ![Language](https://img.shields.io/badge/语言-中文%20%2F%20English-lightgrey)
 
 **在线玩法图鉴：** [翻开 EvolvingMC 冒险手册](https://37o6xpsswwnjifc7moj.traesite.cn)  
+**详细 Wiki：** [玩家攻略、服主配置与开发文档](docs/wiki/README.md)  
 **MOD ID：** `evolvingmc`  
 **当前版本：** `0.1.0-alpha`
 
