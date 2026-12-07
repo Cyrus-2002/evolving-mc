@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "evolvingmc:raid_core"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    }
+  ],
+  "result": {
+    "id": "evolvingmc:quake_hammer",
+    "count": 1
+  }
+}

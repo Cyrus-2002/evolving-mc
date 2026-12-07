@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "min": 5, "max": 8 },
+      "bonus_rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "name": "minecraft:diamond", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "name": "minecraft:redstone", "weight": 7, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 12 } }] },
+        { "type": "minecraft:item", "name": "minecraft:lapis_lazuli", "weight": 6, "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 9 } }] },
+        { "type": "minecraft:item", "name": "minecraft:iron_chestplate", "weight": 3 },
+        { "type": "minecraft:item", "name": "minecraft:diamond_pickaxe", "weight": 2 },
+        { "type": "minecraft:item", "name": "minecraft:bow", "weight": 4, "functions": [{ "function": "minecraft:enchant_with_levels", "levels": { "min": 10, "max": 22 }, "treasure": false }] },
+        { "type": "minecraft:item", "name": "minecraft:arrow", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "min": 8, "max": 20 } }] },
+        { "type": "minecraft:item", "name": "evolvingmc:suppression_arrow", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 5 } }] },
+        { "type": "minecraft:item", "name": "evolvingmc:mutation_tissue", "weight": 6, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] }
+      ]
+    }
+  ]
+}

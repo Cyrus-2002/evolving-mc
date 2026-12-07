@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_sword"
+    },
+    {
+      "item": "evolvingmc:raid_core"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    }
+  ],
+  "result": {
+    "id": "evolvingmc:hunter_blade",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:arrow"
+    },
+    {
+      "item": "minecraft:arrow"
+    },
+    {
+      "item": "minecraft:arrow"
+    },
+    {
+      "item": "minecraft:arrow"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    }
+  ],
+  "result": {
+    "id": "evolvingmc:suppression_arrow",
+    "count": 8
+  }
+}

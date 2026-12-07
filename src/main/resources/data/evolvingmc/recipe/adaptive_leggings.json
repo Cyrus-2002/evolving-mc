@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_leggings"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    }
+  ],
+  "result": {
+    "id": "evolvingmc:adaptive_leggings",
+    "count": 1
+  }
+}

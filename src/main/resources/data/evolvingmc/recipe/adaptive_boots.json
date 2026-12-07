@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_boots"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    },
+    {
+      "item": "evolvingmc:mutation_tissue"
+    }
+  ],
+  "result": {
+    "id": "evolvingmc:adaptive_boots",
+    "count": 1
+  }
+}
