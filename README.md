@@ -1,15 +1,28 @@
-# 🌱 EvolvingMC · 当怪物开始偷偷做笔记
+# 🌱 EvolvingMC
 
-> **“今天你用剑砍了十分钟。明天，它们就带上了盾牌。”**
->
-> 一个会观察你的打法、会针对性进化，也会在中期把压力拉满的 Minecraft 生存 Mod。  
-> 但别担心——我们给你准备了更帅的武器、更硬的护甲，还有一点点连败保护。(๑•̀ㅂ•́)و✧
+### 当怪物开始偷偷研究你的打法……
 
-![Java](https://img.shields.io/badge/Java-21-orange)
-![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-green)
-![NeoForge](https://img.shields.io/badge/NeoForge-21.1.268%2B-blue)
-![Version](https://img.shields.io/badge/Alpha-0.1.0--alpha-purple)
-![Language](https://img.shields.io/badge/语言-中文%20%2F%20English-lightgrey)
+> 你用剑砍了十分钟，第二天，僵尸举起了盾牌。  
+> 你靠弓箭放风筝，远处的身影却越跑越快。  
+> 你搭起高塔想喘口气，低头看见墙上有东西正在往上爬。
+
+**EvolvingMC** 是一个会“观察玩家习惯”的 Minecraft 生存 Mod。世界会经历五个阶段，怪物会针对你的近战、远程、搭高与格挡习惯发生变异；中期猎潮与裂殖区将压力推到顶点，而遗迹中的物资、猎化核心与反制装备，会让你重新掌握主动。
+
+<p align="center">
+  <img src="src/main/resources/assets/evolvingmc/textures/item/hunter_blade.png" width="48" alt="猎手重刃">
+  <img src="src/main/resources/assets/evolvingmc/textures/item/quake_hammer.png" width="48" alt="震地战锤">
+  <img src="src/main/resources/assets/evolvingmc/textures/item/suppression_arrow.png" width="48" alt="抑制箭">
+  <img src="src/main/resources/assets/evolvingmc/textures/item/adaptive_chestplate.png" width="48" alt="适应胸甲">
+  <img src="src/main/resources/assets/evolvingmc/textures/item/raid_core.png" width="48" alt="猎化核心">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-orange" alt="Java 21">
+  <img src="https://img.shields.io/badge/Minecraft-1.21.1-green" alt="Minecraft 1.21.1">
+  <img src="https://img.shields.io/badge/NeoForge-21.1.268%2B-blue" alt="NeoForge 21.1.268+">
+  <img src="https://img.shields.io/badge/Version-0.1.0--alpha-purple" alt="Alpha 0.1.0">
+  <img src="https://img.shields.io/badge/语言-中文%20%2F%20English-lightgrey" alt="中文 / English">
+</p>
 
 **在线玩法图鉴：** [翻开 EvolvingMC 冒险手册](https://37o6xpsswwnjifc7moj.traesite.cn)  
 **详细 Wiki：** [玩家攻略、服主配置与开发文档](https://gitee.com/cyrus2002/evolving-mc/wikis/Home)  
@@ -18,9 +31,62 @@
 
 ---
 
+## ✨ 核心特色
+
+### 🧠 怪物真的会“针对你”
+
+不是简单增加血量，而是根据你的战斗习惯出现不同变种：
+
+| 变异体 | 擅长 | 反制方式 |
+|---|---|---|
+| 🛡️ **盾卫** | 正面减伤、周期抗性 | 绕后，或用震地战锤破防 |
+| 💨 **疾猎者** | 高速接近、减轻箭矢伤害 | 抑制箭减速后近战处理 |
+| 🧗 **攀袭者** | 沿墙攀爬、偷袭高处玩家 | 击退、远程点杀、抑制箭压制 |
+| 👑 **猎化统领** | 高生命、召唤援军 | 先清援军，再集火统领 |
+
+长期不用某种打法，对应的适应权重会逐渐衰减——你随时可以换套路。
+
+### 🪜 五个阶段，像剧情一样推进
+
+**原生期 → 异动期 → 猎化期 → 反制期 → 均衡期**
+
+获得铁锭、钻石、击败统领或制作反制武器都可以推动世界演化；即使一直摸鱼，天数保底也会让世界继续变化。中期最危险，后期则靠成型的 Build 重新变得爽快。
+
+### 🌊 三波猎潮与统领战
+
+猎潮会在预警后分三波进攻，第三波出现猎化统领。统领在 75% 与 40% 生命时会召唤援军。
+
+击败统领可获得猎化核心；也可以手持核心右键，主动开启后期契约挑战。难度不会随次数无限膨胀。
+
+### 🏕️ 随机遗迹与探索奖励
+
+主世界会随机生成三类小型遗迹：
+
+- 🎒 **旅人补给站**：无守卫，适合前期补给；
+- 🏚️ **废弃哨站**：有守卫，产出矿石、附魔武器与箭矢；
+- 🕯️ **空壳神龛**：变异精英镇守，可能开出核心、附魔钻石装备与适应护甲。
+
+用「猎手情报」可以定位已经生成但尚未领取奖励的遗迹。
+
+### 🛠️ 一套完整的反制装备
+
+- **猎手重刃**：对变异体额外造成 35% 伤害；
+- **震地战锤**：范围击退，正面击破盾卫架势；
+- **抑制箭**：减速并压制疾猎、攀爬能力；
+- **适应护甲**：套装提供变异伤害减伤与概率吸收；
+- **镇域锚**：保护基地周边，阻止裂殖扩散与孢囊孵化。
+
+### 🫶 对新手友好的失败保护
+
+- 连续两次被同类变异击杀，重生后获得一次对应反制补给；
+- 显示上次死亡坐标，装备仍可按原版规则找回；
+- 两次猎潮失败后提供一次性核心保底，避免卡关；
+- 玩家建设区块默认受到保护，变异怪默认不能破坏建筑。
+
+---
+
 ## 📖 目录
 
-- [这是什么模组？](#-这是什么模组)
 - [核心玩法循环](#-核心玩法循环)
 - [五个演化阶段](#-五个演化阶段)
 - [怪物小本本](#-怪物小本本)
@@ -35,20 +101,6 @@
 - [项目结构](#-项目结构)
 - [联机、兼容与已知限制](#-联机兼容与已知限制)
 - [后续想做的事](#-后续想做的事)
-
----
-
-## ✨ 这是什么模组？
-
-EvolvingMC 不想只给怪物多塞几滴血，而是想让每一次生存都出现这样的瞬间：
-
-- 你正用剑开心连击，忽然发现僵尸开始正面挡刀；
-- 你靠着弓箭和走位拉扯，远处的怪物却跑得越来越快；
-- 你搭起高塔准备休息，低头一看——墙上怎么有东西在爬？
-- 中期猎潮和裂殖区一起出现，你终于想起：**该换一套打法了。**
-- 击败统领后，猎化核心变成重刃、战锤和抑制箭，局面开始反转。
-
-前期的世界尽量保持原版的亲切，中期压力会明显升高；等到反制装备成型，后期会重新变得爽快。**怪物会变强，但你的工具箱也会变得更有趣。**
 
 ---
 
